@@ -1,0 +1,106 @@
+/* Simple desktop-first styling (no Tailwind) */
+:root {
+  --bg: #eef2f6;
+  --nav: #0b2545;
+  --accent: #083358;
+}
+body,
+html,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: var(--bg);
+}
+.app-root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: var(--nav);
+  color: white;
+}
+.topbar .brand {
+  font-weight: 700;
+}
+.topbar .top-right {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.user-badge {
+  background: var(--accent);
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+.nav {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  background: #fff;
+  border-bottom: 1px solid #e6eef8;
+}
+.nav button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+  background: white;
+  color: var(--nav);
+  cursor: pointer;
+}
+.nav .nav-active {
+  background: var(--nav);
+  color: white;
+}
+.content {
+  padding: 12px;
+  overflow: auto;
+  flex: 1;
+}
+.cards {
+  display: flex;
+  gap: 12px;
+}
+.card {
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+.big {
+  font-size: 28px;
+  font-weight: 700;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 12px;
+  align-items: start;
+}
+.full-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.full-table th,
+.full-table td {
+  border: 1px solid #edf2f7;
+  padding: 8px;
+  text-align: left;
+}
+input,
+select,
+button {
+  display: block;
+  margin: 6px 0;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+}
+button {
+  cursor: pointer;
+}
